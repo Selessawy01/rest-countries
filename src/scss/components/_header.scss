@@ -1,0 +1,53 @@
+@use "../abstract/variables"   as v;
+@use "../abstract/breakpoints" as b;
+
+.header{
+    background : var(--element-color);
+    color      : var(--text-color) ;
+    box-shadow : 0 2px 4px rgba(0, 0, 0, 0.1);
+  
+    width           : 100%;
+    display         : flex;
+    align-items     : center;
+    justify-content : center;
+    margin-inline   : auto;
+    padding-block   : v.$spacing-400;
+
+ &__inner{
+    width           : 21.4375rem;
+    display         : flex;
+    flex-direction  : row;
+    align-items     : center;
+    justify-content : space-between;
+    
+    @media(min-width:b.$bp-md){
+    width           : 42.875rem;
+    }
+   
+    @media(min-width:b.$bp-xl){
+    width          : 80rem;
+    }
+   }
+}
+
+.header__toggle{
+    display         : flex;
+    flex-direction  : row;
+    color           : var(--text-color) ;
+    gap             : v.$spacing-100;
+    align-items     : center;
+    justify-content : center;
+
+    border          : none;
+    background      : transparent;
+}
+
+.header__icon {
+    width          : 1rem;
+    height         : 1rem;
+
+    @media(min-width:b.$bp-xl){
+    width          : 1.25rem;
+    height         : 1.25rem;
+    }
+}

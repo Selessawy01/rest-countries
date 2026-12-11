@@ -1,0 +1,166 @@
+@use "../abstract/breakpoints" as b;
+@use "../abstract/variables" as v;
+
+.country-details{
+    padding-block   : clamp(40px, 5.58vw, 80px);
+    display         : flex;
+    flex-direction  : column;
+    align-items     : flex-start;
+    justify-content : center;
+    gap             : v.$spacing-800;
+    width           : 20rem;
+    margin-inline   : auto;
+
+    @media (min-width: b.$bp-md){
+        width : 35.625rem;
+    }
+
+    @media (min-width: b.$bp-xl){
+        width : 79.875rem;
+    }
+}
+
+.country-details__back{
+    width            : 6.5rem;
+    height           : 2rem;
+    display          : flex;
+    align-items      : center;
+    justify-content  : center;
+    gap              : v.$spacing-100;
+    border           : none;
+    text-decoration  : none;
+    color            : var(--text-color);
+    background-color : var(--element-color);
+    box-shadow       : 0 0 7px 2px rgba(0, 0, 0, 0.1);
+    border-radius    : 0.125rem;
+
+    @media (min-width: b.$bp-md){
+        width  : 8.5rem;
+        height : 2.5rem;
+    }
+}
+
+.country-details__back:focus-visible,
+.country-details__borders-item:focus-visible{
+    outline        : 2px solid currentColor;
+    outline-offset : 2px;
+}
+
+.country-details__back-icon{
+    width            : 1rem;
+    height           : 1rem;
+    transform        : scaleX(1.4);
+    transform-origin : center;
+}
+
+.country-details__content{
+    display         : flex;
+    flex-direction  : column;
+    gap             : v.$spacing-600;
+
+    @media (min-width: b.$bp-xl){
+        width           : 100%;
+        flex-direction  : row;
+        justify-content : space-between;
+    }
+}
+
+.country-details__container{
+    display         : flex;
+    flex-direction  : column;
+    gap             : v.$spacing-400;
+
+    @media (min-width: b.$bp-md){
+        gap : v.$spacing-300;
+    }
+
+    @media (min-width: b.$bp-xl){
+        padding-block : v.$spacing-500;
+        gap           : v.$spacing-800;
+    }
+}
+
+.country-details__flag{
+    width         : 100%;
+    border-radius : 0.3125rem;
+
+    @media (min-width: b.$bp-xl){
+        width : 35rem;
+    }
+}
+
+.country-details__name{
+    padding-block-end : v.$spacing-200;
+}
+
+.country-details__stats{
+    display        : flex;
+    flex-direction : column;
+    gap            : v.$spacing-400;
+
+    @media (min-width: b.$bp-md){
+        flex-direction  : row;
+        justify-content : space-between;
+    }
+}
+
+.country-details__stats-primary,
+.country-details__stats-secondary{
+    display        : flex;
+    flex-direction : column;
+    gap            : v.$spacing-200;
+    margin         : 0;
+}
+
+.country-details__stat{
+    display : flex;
+    gap     : v.$spacing-100;
+}
+
+.country-details__stat dd{
+    margin : 0;
+}
+
+/* ---------- Border countries ---------- */
+
+.country-details__borders{
+    width          : 100%;
+    display        : flex;
+    flex-direction : column;
+    gap            : v.$spacing-200;
+
+    @media (min-width: b.$bp-md){
+        flex-direction : row;
+    }
+}
+
+.country-details__borders-list{
+    display               : grid;
+    grid-template-columns : repeat(3, minmax(6rem, 1fr));
+    gap                   : 0.625rem;
+    list-style            : none;
+    margin                : 0;
+    padding               : 0;
+}
+
+
+.country-details__borders-list > li{
+    display : flex;
+}
+
+
+.country-details__borders-item{
+    flex            : 1;
+    display         : flex;
+    align-items     : center;
+    justify-content : center;
+    padding         : v.$spacing-100 v.$spacing-200;
+    text-align      : center;
+    text-decoration : none;
+    color           : inherit;
+    background      : var(--element-color);
+    border          : 1px solid var(--color-border);
+    border-radius   : 0.125rem;
+    box-shadow      : 0 0 7px 2px rgba(0, 0, 0, 0.1);
+    overflow-wrap   : anywhere;   
+}

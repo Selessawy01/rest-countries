@@ -1,0 +1,54 @@
+@use "../abstract/breakpoints" as b;
+@use "../abstract/variables"   as v;
+
+.home {
+    display:flex ;
+    flex-direction  : column;
+    align-items     : center;
+    justify-content : center;
+    width           : 100%;
+    margin-inline   : auto;
+    max-width       : 79.5rem;
+    margin-inline   : auto;
+}   
+.home__controls{
+    width           : 21.4375rem;
+    display         : flex;
+    flex-direction  : column;
+    align-items     : flex-start;
+    justify-content : center;
+    gap             : v.$spacing-500;
+
+    padding-block   : v.$spacing-300;
+   
+
+    @media(min-width:b.$bp-md){
+    width           : 43rem;
+    padding-block   : v.$spacing-600;
+    flex-direction  : row;
+    align-items     : center;
+    justify-content : space-between;
+    gap             : v.$spacing-100;
+    }
+    @media(min-width:b.$bp-xl){
+    gap   : unset;
+    width : 100%;
+    }
+}
+
+.visually-hidden {
+    position    : absolute;
+    width       : 1px;
+    height      : 1px;
+    margin      : -1px;
+    padding     : 0;
+    overflow    : hidden;
+    clip-path   : inset(50%);
+    white-space : nowrap;
+    border      : 0;
+}
+
+.home__empty {
+    text-align : center;
+    padding    : v.$spacing-300;   
+}
