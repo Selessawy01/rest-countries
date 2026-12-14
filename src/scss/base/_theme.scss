@@ -6,6 +6,8 @@
   --element-color   : #{v.$white};
   --text-color      : #{v.$grey-950};
   --input-color     : #{v.$grey-400};
+  --color-border    : #{v.$grey-350};
+  --color-hover     : #{v.$grey-100};
   color-scheme      : light;
 }
 
@@ -14,6 +16,8 @@
   --element-color  : #{v.$blue-900};
   --text-color     : #{v.$white};
   --input-color    : #{v.$white};
+  --color-border    : #{v.$grey-350};
+  --color-hover     : #{v.$blue-950};
   color-scheme     : dark;
 }
 

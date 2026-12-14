@@ -2,8 +2,9 @@
 @use "../abstract/variables"   as v;
 
 .search{
-    width : 100%;
-    margin: 0;
+    width  : 100%;
+    margin : 0;
+    height : clamp(3rem,8vw,3.5rem);
 
     @media(min-width:b.$bp-md){
     width : 30rem;
@@ -12,10 +13,10 @@
 }
 .search__field{
 
-    background    : var(--element-color);
-    width         : 100%;
-    padding       : clamp(v.$spacing-200,3vw,v.$spacing-250) v.$spacing-400;
-    border-radius : 0.3125rem;
+    background     : var(--element-color);
+    padding-inline : v.$spacing-400;
+    height         : 100%;
+    border-radius  : 0.3125rem;
 
     display         : flex;
     flex-direction  : row;

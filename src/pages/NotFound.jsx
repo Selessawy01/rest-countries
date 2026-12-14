@@ -1,5 +1,6 @@
 import { Link } from "react-router"
 import { ArrowLeft } from "lucide-react"
+import { useEffect } from "react"
 
 function NotFound() {
   useEffect(() => {
