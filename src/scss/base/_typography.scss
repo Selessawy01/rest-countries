@@ -1,65 +1,65 @@
 @use "../abstract/variables" as v;
 
 .text-preset-1 {
-    font-size   : v.$fs-600;
-    font-weight : v.$fw-ExtraBold ;
-    line-height : 137.5%;
+  font-size: v.$fs-600;
+  font-weight: v.$fw-ExtraBold;
+  line-height: 137.5%;
 }
-.text-preset-1--fluid{
-    font-size   : clamp(v.$fs-200,5vw,v.$fs-600);
+.text-preset-1--fluid {
+  font-size: clamp(v.$fs-200, 5vw, v.$fs-600);
 }
 
 .text-preset-2 {
-    font-size   : v.$fs-500;
-    font-weight : v.$fw-ExtraBold ;
-    line-height : 137.5%;
+  font-size: v.$fs-500;
+  font-weight: v.$fw-ExtraBold;
+  line-height: 137.5%;
 }
-.text-preset-2--fluid{
-    font-size   : clamp(v.$fs-200,3.2vw,v.$fs-500);
+.text-preset-2--fluid {
+  font-size: clamp(v.$fs-200, 3.2vw, v.$fs-500);
 }
 
 .text-preset-3 {
-    font-size   : v.$fs-400;
-    font-weight : v.$fw-ExtraBold ;
-    line-height : 145%;
+  font-size: v.$fs-400;
+  font-weight: v.$fw-ExtraBold;
+  line-height: 145%;
 }
 
 .text-preset-4 {
-    font-size   : v.$fs-300;
-    font-weight : v.$fw-semiBold ;
-    line-height : 200%;
+  font-size: v.$fs-300;
+  font-weight: v.$fw-semiBold;
+  line-height: 200%;
 }
 
 .text-preset-4--light {
-    font-weight : v.$fw-light ;
+  font-weight: v.$fw-light;
 }
 
 .text-preset-5 {
-    font-size   : v.$fs-200;
-    font-weight : v.$fw-semiBold ;
-    line-height : 145%;
+  font-size: v.$fs-200;
+  font-weight: v.$fw-semiBold;
+  line-height: 145%;
 }
 .text-preset-5--light {
-    font-weight : v.$fw-light ;
+  font-weight: v.$fw-light;
 }
 
 .text-preset-6 {
-    font-size   : v.$fs-100;
-    font-weight : v.$fw-semiBold ;
-    line-height : 135%;
+  font-size: v.$fs-100;
+  font-weight: v.$fw-semiBold;
+  line-height: 135%;
 }
-.text-preset-6--fluid{
-    font-size   : clamp(v.$fs-100,1.5vw,v.$fs-300);
+.text-preset-6--fluid {
+  font-size: clamp(v.$fs-100, 1.5vw, v.$fs-300);
 }
 
 .text-preset-6--regular {
-    font-weight : v.$fw-regular ;
-} 
-.text-preset-6--fluid-2{
-     font-size  : clamp(v.$fs-100,3vw,v.$fs-200);
-     line-height: 225%;
+  font-weight: v.$fw-regular;
+}
+.text-preset-6--fluid-2 {
+  font-size: clamp(v.$fs-100, 3vw, v.$fs-200);
+  line-height: 225%;
 }
 
 .text-preset-6--light {
-    font-weight  :v.$fw-light ;
+  font-weight: v.$fw-light;
 }

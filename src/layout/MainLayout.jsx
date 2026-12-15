@@ -9,11 +9,11 @@ function MainLayout({ theme, toggleTheme }) {
 
   // after navigating, move focus to <main> (but not on first load)
   useEffect(() => {
-  if (prevPathname.current === pathname) return   
-  prevPathname.current = pathname
-  mainRef.current?.focus({ preventScroll: true })
-  window.scrollTo(0, 0)
-}, [pathname])
+    if (prevPathname.current === pathname) return
+    prevPathname.current = pathname
+    mainRef.current?.focus({ preventScroll: true })
+    window.scrollTo(0, 0)
+  }, [pathname])
 
   const skipToContent = (e) => {
     e.preventDefault()

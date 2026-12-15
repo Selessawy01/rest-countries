@@ -1,57 +1,47 @@
 // COLORS
-$white        : #FFFFFF;
-$black        : #000000;
+$white: #ffffff;
+$black: #000000;
 
-$grey-950       : #111517;
-$grey-400       : #808080;
-$grey-350       : #979797;
-$grey-300       : #B2B2B2;
-$grey-250       : #C4C4C4;
-$grey-100       : #f2f2f2;
-$grey-50        : #FCFCFC;
+$grey-950: #111517;
+$grey-400: #808080;
+$grey-350: #979797;
+$grey-300: #b2b2b2;
+$grey-250: #c4c4c4;
+$grey-100: #f2f2f2;
+$grey-50: #fcfcfc;
 
-
-$blue-950       : #202C36;
-$blue-900       : #2B3844;
-
+$blue-950: #202c36;
+$blue-900: #2b3844;
 
 // SPACING
-$spacing-100  : 0.5rem;     // 8px
-$spacing-200  : 1rem;       // 16px
-$spacing-250  : 1.125rem;   // 18px
-$spacing-300  : 1.5rem;     // 24px
-$spacing-400  : 2rem;       // 32px
-$spacing-500  : 2.5rem;     // 40px
-$spacing-600  : 3rem;       // 48px
-$spacing-700  : 3.5rem;     // 56px
-$spacing-800  : 4rem;       // 64px
-$spacing-900  : 4.5rem;     // 72px
-$spacing-1000 : 5rem;       // 80px
+$spacing-100: 0.5rem; // 8px
+$spacing-200: 1rem; // 16px
+$spacing-250: 1.125rem; // 18px
+$spacing-300: 1.5rem; // 24px
+$spacing-400: 2rem; // 32px
+$spacing-500: 2.5rem; // 40px
+$spacing-600: 3rem; // 48px
+$spacing-700: 3.5rem; // 56px
+$spacing-800: 4rem; // 64px
+$spacing-900: 4.5rem; // 72px
+$spacing-1000: 5rem; // 80px
 
 // TYPOGRAPHY
-$ff-nunito   :  "Nunito Sans", sans-serif;
+$ff-nunito: "Nunito Sans", sans-serif;
 
 // Typography — font sizes
-$fs-100  : 0.75rem;    // 12px
-$fs-200  : 0.875rem;   // 14px 
-$fs-300  : 1rem;       // 16px 
-$fs-400  : 1.125rem ;  // 18px
-$fs-500  : 1.5rem;     // 24px 
-$fs-600  : 2rem;       // 32px
-
-
+$fs-100: 0.75rem; // 12px
+$fs-200: 0.875rem; // 14px
+$fs-300: 1rem; // 16px
+$fs-400: 1.125rem; // 18px
+$fs-500: 1.5rem; // 24px
+$fs-600: 2rem; // 32px
 
 //font weight
-$fw-ExtraBold   : 800;
-$fw-semiBold    : 600;
-$fw-regular     : 400;
-$fw-light       : 300;
+$fw-ExtraBold: 800;
+$fw-semiBold: 600;
+$fw-regular: 400;
+$fw-light: 300;
 
-$txt-primary-clr     : $grey-950;
-$txt-secondary-clr   : $grey-400;
-
-
-
-
-
-
+$txt-primary-clr: $grey-950;
+$txt-secondary-clr: $grey-400;

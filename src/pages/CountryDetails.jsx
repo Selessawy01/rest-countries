@@ -1,55 +1,57 @@
-import { useEffect } from "react";
-import  { useParams, Link} from "react-router"
-import  countries from "../data/data.json"
-import  { ArrowLeft } from "lucide-react";
+import { useEffect } from "react"
+import { useParams, Link } from "react-router"
+import countries from "../data/data.json"
+import { ArrowLeft } from "lucide-react"
 
 const countriesByCode = new Map(countries.map((c) => [c.alpha3Code, c]))
 
 function CountryDetails() {
-    const {code}  =useParams();
-    const country = countriesByCode.get(code)
+  const { code } = useParams()
+  const country = countriesByCode.get(code)
 
-    useEffect(() => {
+  useEffect(() => {
     document.title = country
-    ? `${country.name} | Where is the world?`
-    : "Country not found | Where is the world?"
-    }, [country])
-    
-    if (!country) {
-      return (
-        <section className="country-details">
+      ? `${country.name} | Where is the world?`
+      : "Country not found | Where is the world?"
+  }, [country])
+
+  if (!country) {
+    return (
+      <section className="country-details">
         <h2 className="text-preset-2">Country not found</h2>
         <Link to="/" className="country-details__back text-preset-4 text-preset-4--light">
           <ArrowLeft className="country-details__back-icon" aria-hidden="true" />
           Back to all countries
         </Link>
       </section>
-      )
-    }
+    )
+  }
 
-    const borderCountries = (country.borders ?? [])
+  const borderCountries = (country.borders ?? [])
     .map((borderCode) => countriesByCode.get(borderCode))
     .filter(Boolean)
 
-    return (
-    
-      
-      <section className="country-details">   
-        <Link to="/" className="country-details__back text-preset-4 text-preset-4--light">
+  return (
+    <section className="country-details">
+      <Link to="/" className="country-details__back text-preset-4 text-preset-4--light">
         <ArrowLeft className="country-details__back-icon" aria-hidden="true" />
         Back
       </Link>
 
-        <div className="country-details__content">
-          <img className="country-details__flag" src={country.flags.svg}   alt={`Flag of ${country.name}`}></img>
-          
-          <div className="country-details__container">
-            <div className="country-details__info">
-              <h2 className="country-details__name text-preset-2">{country.name}</h2>
+      <div className="country-details__content">
+        <img
+          className="country-details__flag"
+          src={country.flags.svg}
+          alt={`Flag of ${country.name}`}
+        ></img>
 
-              <div className="country-details__stats">
-                <dl className="country-details__stats-primary">
-                 <div className="country-details__stat">
+        <div className="country-details__container">
+          <div className="country-details__info">
+            <h2 className="country-details__name text-preset-2">{country.name}</h2>
+
+            <div className="country-details__stats">
+              <dl className="country-details__stats-primary">
+                <div className="country-details__stat">
                   <dt className="country-details__label text-preset-5">Native Name:</dt>
                   <dd className="text-preset-5--light">{country.nativeName}</dd>
                 </div>
@@ -69,9 +71,9 @@ function CountryDetails() {
                   <dt className="country-details__label text-preset-5">Capital:</dt>
                   <dd className="text-preset-5--light">{country.capital ?? "—"}</dd>
                 </div>
-                </dl>
-                <dl className="country-details__stats-secondary">
-                  <div className="country-details__stat">
+              </dl>
+              <dl className="country-details__stats-secondary">
+                <div className="country-details__stat">
                   <dt className="country-details__label text-preset-5">Top Level Domain:</dt>
                   <dd className="text-preset-5--light">
                     {country.topLevelDomain?.join(", ") ?? "—"}
@@ -89,16 +91,13 @@ function CountryDetails() {
                     {country.languages?.map((l) => l.name).join(", ") ?? "—"}
                   </dd>
                 </div>
-                </dl>
-              </div>
+              </dl>
             </div>
+          </div>
 
-            
           {borderCountries.length > 0 && (
             <div className="country-details__borders">
-              <h3 className="country-details__borders-title text-preset-4">
-                Border Countries:
-              </h3>
+              <h3 className="country-details__borders-title text-preset-4">Border Countries:</h3>
               <ul className="country-details__borders-list">
                 {borderCountries.map((b) => (
                   <li key={b.alpha3Code}>
@@ -113,10 +112,9 @@ function CountryDetails() {
               </ul>
             </div>
           )}
-          </div>
         </div>
-      </section>
-  
-)
+      </div>
+    </section>
+  )
 }
 export default CountryDetails

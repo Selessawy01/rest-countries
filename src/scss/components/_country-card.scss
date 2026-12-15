@@ -1,70 +1,68 @@
 @use "../abstract/breakpoints" as b;
-@use "../abstract/variables"   as v;
+@use "../abstract/variables" as v;
 
 .country-card {
-    position        : relative;
-    width           : 100%;
-    height          : 21rem;
-    color           : var(--text-color);
-    background      : var(--element-color);
-    border-radius   : 0.3125rem;
-    box-shadow      : 0 0 7px 2px rgba(0, 0, 0, 0.1);
-    display         : flex;
-    flex-direction  : column;
-    gap             : v.$spacing-300;
-
-    
+  position: relative;
+  width: 100%;
+  height: 21rem;
+  color: var(--text-color);
+  background: var(--element-color);
+  border-radius: 0.3125rem;
+  box-shadow: 0 0 7px 2px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-300;
 }
-.country-card__link{
-    color           : inherit;
-    text-decoration : none;
+.country-card__link {
+  color: inherit;
+  text-decoration: none;
 }
 
-.country-card__link::after{
-    content  : "";
-    position : absolute;
-    inset    : 0;
+.country-card__link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
 }
 
-.country-card__link:focus-visible{
-    outline : none;
+.country-card__link:focus-visible {
+  outline: none;
 }
-.country-card__link:focus-visible::after{
-    outline        : 2px solid currentColor;
-    outline-offset : 2px;
-    border-radius  : 0.3125rem;
-}
-
-.country-card__flag{
-    border-radius   : 0.3125rem 0.3125rem 0 0;
-    height          : 10rem;
-    width           : 100%;
-    max-height      : 100%;
-    display         : block;
-    object-fit      : cover;
-} 
-.country-card__body{
-    margin-inline-start : v.$spacing-300;
-    display             : flex;
-    flex-direction      : column;
-    gap                 : v.$spacing-200;
+.country-card__link:focus-visible::after {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+  border-radius: 0.3125rem;
 }
 
-.country-card__stats{
-    margin          : 0;      
-    display         : flex;
-    flex-direction  : column;
-    align-items     : flex-start;
-    justify-content : flex-start;
-    gap             : v.$spacing-100;
-    text-align      : left;
+.country-card__flag {
+  border-radius: 0.3125rem 0.3125rem 0 0;
+  height: 10rem;
+  width: 100%;
+  max-height: 100%;
+  display: block;
+  object-fit: cover;
+}
+.country-card__body {
+  margin-inline-start: v.$spacing-300;
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-200;
+}
+
+.country-card__stats {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: v.$spacing-100;
+  text-align: left;
 }
 .country-card__stat {
-    display        : flex;
-    flex-direction : row;
-    gap            : v.$spacing-100;
+  display: flex;
+  flex-direction: row;
+  gap: v.$spacing-100;
 }
 
-.country-card__stat dd{                   
-    margin         : 0;
+.country-card__stat dd {
+  margin: 0;
 }

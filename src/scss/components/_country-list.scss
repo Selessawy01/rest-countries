@@ -1,27 +1,26 @@
 @use "../abstract/breakpoints" as b;
 @use "../abstract/variables" as v;
 
-.country-list{
+.country-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 16.5625rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: v.$spacing-500;
 
-    list-style : none;
-    margin     : 0;
-    padding    : 0;
-    width           : 16.5625rem;
-    display         : flex;
-    flex-direction  : column;
-    align-items     : center;
-    justify-content : center;
-    gap             : v.$spacing-500;
+  @media (min-width: b.$bp-md) {
+    width: 37.5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: v.$spacing-900;
+  }
 
-    @media(min-width:b.$bp-md){
-    width                 : 37.5rem;
-    display               : grid;
-    grid-template-columns : 1fr 1fr;
-    gap                   : v.$spacing-900;
-    }
-
-    @media(min-width:b.$bp-xl){
-    width                 : 79.5rem;
-    grid-template-columns : 1fr 1fr 1fr 1fr;
-    }
+  @media (min-width: b.$bp-xl) {
+    width: 79.5rem;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
 }

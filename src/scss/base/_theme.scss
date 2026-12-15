@@ -2,34 +2,34 @@
 @use "../abstract/variables" as v;
 
 :root {
-  --bg-color        : #{v.$grey-50};
-  --element-color   : #{v.$white};
-  --text-color      : #{v.$grey-950};
-  --input-color     : #{v.$grey-400};
-  --color-border    : #{v.$grey-350};
-  --color-hover     : #{v.$grey-100};
-  color-scheme      : light;
+  --bg-color: #{v.$grey-50};
+  --element-color: #{v.$white};
+  --text-color: #{v.$grey-950};
+  --input-color: #{v.$grey-400};
+  --color-border: #{v.$grey-350};
+  --color-hover: #{v.$grey-100};
+  color-scheme: light;
 }
 
 [data-theme="dark"] {
-  --bg-color       : #{v.$blue-950};
-  --element-color  : #{v.$blue-900};
-  --text-color     : #{v.$white};
-  --input-color    : #{v.$white};
-  --color-border    : #{v.$grey-350};
-  --color-hover     : #{v.$blue-950};
-  color-scheme     : dark;
+  --bg-color: #{v.$blue-950};
+  --element-color: #{v.$blue-900};
+  --text-color: #{v.$white};
+  --input-color: #{v.$white};
+  --color-border: #{v.$grey-350};
+  --color-hover: #{v.$blue-950};
+  color-scheme: dark;
 }
 
 [data-theme] {
-  min-height       : 100vh;
-  background-color : var(--bg-color);
-  color            : var(--text-color);
+  min-height: 100vh;
+  background-color: var(--bg-color);
+  color: var(--text-color);
 }
 
 body {
-  min-height       : 100vh;
-  min-height       : 100dvh;
-  background-color : var(--bg-color);
-  color            : var(--text-color);
+  min-height: 100vh;
+  min-height: 100dvh;
+  background-color: var(--bg-color);
+  color: var(--text-color);
 }

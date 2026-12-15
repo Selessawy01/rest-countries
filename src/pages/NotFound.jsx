@@ -4,8 +4,8 @@ import { useEffect } from "react"
 
 function NotFound() {
   useEffect(() => {
-  document.title = "Page not found | Where is the world?"
-}, [])
+    document.title = "Page not found | Where is the world?"
+  }, [])
   return (
     <section className="country-details">
       <h2 className="text-preset-2">Page not found</h2>

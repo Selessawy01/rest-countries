@@ -1,30 +1,41 @@
 @use "../abstract/variables" as v;
 
-*, *::after, *::before {
-    margin    : 0;
-    padding   : 0;
-    box-sizing: border-box;
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 //* { outline: 1px solid red; }
 
-img,picture,video,canvas,svg {   
-    display   : block;
-    max-width : 100%;  
-    height    : auto;
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
 }
 
 button,
 input,
 textarea,
 select {
-    font-size  : inherit;
-    font-weight: inherit;
+  font-size: inherit;
+  font-weight: inherit;
 }
 
-h1,h2,h3,h4,h5,h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   margin: 0;
-  font-size   : inherit;
-  font-weight : inherit;
+  font-size: inherit;
+  font-weight: inherit;
 }
 
 html {
@@ -32,14 +43,15 @@ html {
 }
 
 body {
- line-height: 1.5;
+  line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   background-color: var(--bg-color);
-  margin:0;
+  margin: 0;
 }
 
-html,body {
-   font-family  : v.$ff-nunito;
+html,
+body {
+  font-family: v.$ff-nunito;
 }
 
 button {
@@ -47,8 +59,8 @@ button {
 }
 
 fieldset {
-  border          : 0;
-  min-inline-size : 0;
+  border: 0;
+  min-inline-size: 0;
 }
 
 :focus-visible {
