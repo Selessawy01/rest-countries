@@ -14,18 +14,20 @@
   padding-block: v.$spacing-400;
 
   &__inner {
-    width: 21.4375rem;
+    max-width: 21.4375rem;
+    padding-inline: v.$spacing-100;
+    width:100%;
     display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
 
     @media (min-width: b.$bp-md) {
-      width: 42.875rem;
+    max-width:43rem;
     }
 
     @media (min-width: b.$bp-xl) {
-      width: 80rem;
+     max-width: 80rem;
     }
   }
 }
