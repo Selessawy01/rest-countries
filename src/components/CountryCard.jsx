@@ -1,12 +1,16 @@
-import { Link } from "react-router"
+import { Link,useLocation  } from "react-router"
 
-function CountryCard({ country }) {
+function CountryCard({ country }) 
+{
+  const location = useLocation()
   return (
     <article className="country-card" key={country.alpha3Code}>
       <img className="country-card__flag" src={country.flags.svg} alt="" loading="lazy" />
       <div className="country-card__body">
         <h2 className="country-card__name text-preset-3">
-          <Link className="country-card__link" to={`/country/${country.alpha3Code}`}>
+          <Link className="country-card__link" 
+                to={`/country/${country.alpha3Code}`}
+                state={{ from: location.search }}>
             {country.name}
           </Link>
         </h2>

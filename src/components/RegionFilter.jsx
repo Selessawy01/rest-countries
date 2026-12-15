@@ -84,6 +84,7 @@ function RegionFilter({ region, setRegion }) {
   return (
     <div
       className="region-filter text-preset-6 text-preset-6--regular text-preset-6--fluid-2"
+      role="presentation"
       ref={ref}
       onKeyDown={handleKeyDown}
       onBlur={handleBlur}

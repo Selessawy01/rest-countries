@@ -1,5 +1,5 @@
 import { useEffect } from "react"
-import { useParams, Link } from "react-router"
+import { useParams, Link ,useLocation} from "react-router"
 import countries from "../data/data.json"
 import { ArrowLeft } from "lucide-react"
 
@@ -8,6 +8,8 @@ const countriesByCode = new Map(countries.map((c) => [c.alpha3Code, c]))
 function CountryDetails() {
   const { code } = useParams()
   const country = countriesByCode.get(code)
+  const location = useLocation()
+  const backTo = `/${location.state?.from ?? ""}`
 
   useEffect(() => {
     document.title = country
@@ -33,7 +35,7 @@ function CountryDetails() {
 
   return (
     <section className="country-details">
-      <Link to="/" className="country-details__back text-preset-4 text-preset-4--light">
+      <Link to={backTo} className="country-details__back text-preset-4 text-preset-4--light">
         <ArrowLeft className="country-details__back-icon" aria-hidden="true" />
         Back
       </Link>
@@ -104,6 +106,7 @@ function CountryDetails() {
                     <Link
                       className="country-details__borders-item text-preset-6 text-preset-6--light text-preset-6--fluid-2"
                       to={`/country/${b.alpha3Code}`}
+                      state={location.state}
                     >
                       {b.name}
                     </Link>

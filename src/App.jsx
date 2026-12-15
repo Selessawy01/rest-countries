@@ -9,7 +9,10 @@ function getInitialTheme() {
   try {
     const saved = localStorage.getItem("theme")
     if (saved === "light" || saved === "dark") return saved
-  } catch {}
+  } catch (error) {
+        console.warn("Could not read saved theme:", error)
+
+  }
   return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"
 }
 
@@ -20,7 +23,9 @@ function App() {
     document.documentElement.dataset.theme = theme
     try {
       localStorage.setItem("theme", theme)
-    } catch {}
+    } catch (error) {
+      console.warn("Could not save theme:", error)
+    }
   }, [theme])
 
   const toggleTheme = () => setTheme((t) => (t === "light" ? "dark" : "light"))

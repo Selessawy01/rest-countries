@@ -8,6 +8,7 @@
   --input-color: #{v.$grey-400};
   --color-border: #{v.$grey-350};
   --color-hover: #{v.$grey-100};
+   --focus-color: #{v.$blue-900};
   color-scheme: light;
 }
 
@@ -18,6 +19,7 @@
   --input-color: #{v.$white};
   --color-border: #{v.$grey-350};
   --color-hover: #{v.$blue-950};
+  --focus-color: #{v.$white}; 
   color-scheme: dark;
 }
 

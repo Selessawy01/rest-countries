@@ -11,7 +11,7 @@
 
 .skip-link:focus-visible {
   transform: translateY(0);
-  outline: 2px solid currentColor;
+  outline: 2px solid var(--focus-color);
   outline-offset: -4px;
 }
 
