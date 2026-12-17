@@ -12,7 +12,7 @@
 .skip-link:focus-visible {
   transform: translateY(0);
   outline: 2px solid var(--focus-color);
-  outline-offset: -4px;
+  outline-offset: -2px;
 }
 
 .layout__content:focus {
@@ -23,4 +23,8 @@
   .skip-link {
     transition: transform 0.15s ease;
   }
+}
+h2[tabindex="-1"]:focus-visible {
+  outline: 2px solid var(--focus-color);
+  outline-offset: 4px;
 }

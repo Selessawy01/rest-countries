@@ -8,8 +8,19 @@
   --input-color: #{v.$grey-400};
   --color-border: #{v.$grey-350};
   --color-hover: #{v.$grey-100};
-   --focus-color: #{v.$blue-900};
+  --focus-color: #{v.$blue-900};
+  --color-border: #{v.$grey-250}; 
   color-scheme: light;
+
+  --page-gutter: 1rem;       
+
+  @media (min-width: b.$bp-md) {
+    --page-gutter: 2.5rem; 
+  }
+
+  @media (min-width: b.$bp-xl) {
+    --page-gutter: 5rem;    
+      }
 }
 
 [data-theme="dark"] {
@@ -20,6 +31,7 @@
   --color-border: #{v.$grey-350};
   --color-hover: #{v.$blue-950};
   --focus-color: #{v.$white}; 
+  --color-border: #{v.$blue-900}; 
   color-scheme: dark;
 }
 

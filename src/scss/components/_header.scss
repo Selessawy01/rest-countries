@@ -14,21 +14,12 @@
   padding-block: v.$spacing-400;
 
   &__inner {
-    max-width: 21.4375rem;
     padding-inline: v.$spacing-100;
-    width:100%;
+    width: min(100% - 2 * var(--page-gutter), 80rem);
     display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
-
-    @media (min-width: b.$bp-md) {
-    max-width:43rem;
-    }
-
-    @media (min-width: b.$bp-xl) {
-     max-width: 80rem;
-    }
   }
 }
 
@@ -42,6 +33,12 @@
 
   border: none;
   background: transparent;
+  cursor:pointer;
+}
+
+.header__toggle:focus-visible {
+  outline: 2px solid var(--focus-color);
+  outline-offset: 2px;
 }
 
 .header__icon {
@@ -53,3 +50,4 @@
     height: 1.25rem;
   }
 }
+
